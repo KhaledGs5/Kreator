@@ -1,0 +1,47 @@
+# --- Secrets: real keys live only in backend/.env ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# --- Node / frontend ---
+node_modules/
+dist/
+*.tsbuildinfo
+npm-debug.log*
+
+# --- Large local downloads (re-created on setup) ---
+# Godot binaries and the CC0 3D library (the backend downloads the library itself on first start)
+tools/
+
+# --- What Kreator makes at runtime ---
+# Generated Godot projects, builds and trailers
+generated/
+# Godot editor cache inside any project
+.godot/
+
+# --- Demo videos: large binaries; upload them to a GitHub release or the README instead ---
+showcase/*.mp4
+showcase/*.webm
+
+# --- Editors and OS ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Logs ---
+*.log

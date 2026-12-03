@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-dotenv
+sqlalchemy
+psycopg[binary]
+alembic
+pytest
+httpx
+pillow
+rembg[cpu]
+imageio-ffmpeg
