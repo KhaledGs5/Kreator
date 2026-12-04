@@ -9,7 +9,7 @@ Windows build, with no clicks in between. Then you change anything you like, aga
 It runs entirely on free tiers: Groq and Gemini for the agents, Cloudflare Workers AI for painting, CC0 3D
 assets, and the Godot 4 engine. API cost: $0.
 
-![Kreator: one sentence in, a playable 3D game out](showcase/kreator-linkedin.png)
+![Kreator: one sentence in, a playable 3D game out](docs/images/kreator-linkedin.png)
 
 ## What it does
 
@@ -25,8 +25,8 @@ assets, and the Godot 4 engine. API cost: $0.
   you approve. Godot re-checks the game, every change is versioned, and any change can be undone.
 
 <p align="center">
-  <img src="showcase/mowgli-bow-hunt.png" width="49%" alt="Mowgli's Hunt: shooting a jackal from far away">
-  <img src="showcase/kreator-home.png" width="49%" alt="The Kreator studio">
+  <img src="docs/images/mowgli-bow-hunt.png" width="49%" alt="Mowgli's Hunt: shooting a jackal from far away">
+  <img src="docs/images/kreator-home.png" width="49%" alt="The Kreator studio">
 </p>
 
 ## How it works
@@ -52,7 +52,7 @@ Idea ─► Design doc ─► World & characters ─► Code ─► Art + 3D ─
 Every step is stored as versioned documents in PostgreSQL and shown live in the studio. Details of each
 workflow are in [docs/architecture.md](docs/architecture.md).
 
-![A game's page in the studio: pipeline, change requests, agent team and release](showcase/kreator-studio.png)
+![A game's page in the studio: pipeline, change requests, agent team and release](docs/images/kreator-studio.png)
 
 ## Tech stack
 
@@ -130,12 +130,11 @@ backend/
   alembic/        # database migrations
   tests/
 frontend/src/     # the studio (React)
-docs/             # architecture notes
-showcase/         # screenshots
+docs/             # architecture notes and README images
 ```
 
-Not in the repository: `tools/` (Godot and the 3D library), `generated/` (games Kreator makes) and
-`backend/.env` (your keys).
+Not in the repository: `tools/` (Godot and the 3D library), `generated/` (games Kreator makes),
+`showcase/` (demo videos and posts) and `backend/.env` (your keys).
 
 ## Credits
 

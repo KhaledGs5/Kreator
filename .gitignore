@@ -31,9 +31,8 @@ generated/
 # Godot editor cache inside any project
 .godot/
 
-# --- Demo videos: large binaries; upload them to a GitHub release or the README instead ---
-showcase/*.mp4
-showcase/*.webm
+# --- Local showcase: demo videos, marketing images and posts ---
+showcase/
 
 # --- Editors and OS ---
 .vscode/
